@@ -1785,6 +1785,12 @@
 			"url": "https://www.pdf-accessible.com/en/"
 		},
 		{
+			"title": "Adobe Acrobat Accessibility Checker errors and how to fix them",
+			"description": "A guide to interpreting Acrobat Pro accessibility results, fixing common PDF issues and identifying checks that require human review.",
+			"additional": "Celsari",
+			"url": "https://celsari.com/guides/acrobat-accessibility-checker-errors/"
+		},
+		{
 			"title": "Create and verify PDF accessibility (Acrobat Pro)",
 			"description": "Acrobat tools make it easy to create accessible PDFs and check the accessibility of existing PDFs. You can create PDFs to meet common accessibility standards, such as Web Content Accessibility Guidelines (WCAG) 2.0 and PDF/UA (Universal Access, or ISO 14289).",
 			"additional": "Adobe",
